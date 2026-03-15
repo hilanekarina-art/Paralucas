@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para o meu amor, Lucas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            margin: 0; 
+            background-color: #0d3b1f; 
+            color: #ffffff; 
+            font-family: 'Montserrat', sans-serif; 
+            display: flex; 
+            justify-content: center; 
+            padding: 40px 20px; 
+            overflow-x: hidden;
+        }
+        
+        .lyrics-container { 
+            max-width: 700px; 
+            width: 100%; 
+        }
+
+        .album-header { 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            gap: 25px; 
+            margin-bottom: 60px; 
+            text-align: center; 
+        }
+
+        .cover-art { 
+            width: 280px; 
+            height: 280px; 
+            background: #282828; 
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5); 
+            border-radius: 12px; 
+            overflow: hidden; 
+        }
+
+        .cover-art img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+        }
+
+        .album-info h1 { 
+            font-size: 3rem; 
+            margin: 10px 0 0 0; 
+            font-weight: 800; 
+            letter-spacing: -1px;
+        }
+
+        .album-info p { 
+            color: #1db954; 
+            text-transform: uppercase; 
+            font-size: 1rem; 
+            margin: 5px 0; 
+            font-weight: 600;
+        }
+        
+        .lyrics-content { 
+            font-size: 1.7rem; 
+            font-weight: 700; 
+            line-height: 1.6; 
+            color: rgba(255, 255, 255, 0.4); /* Efeito de letra de música do Spotify */
+        }
+
+        .lyrics-content p { 
+            margin-bottom: 50px; 
+            transition: color 0.5s;
+        }
+
+        /* Destaque para as frases principais */
+        .highlight-lyrics { 
+            color: #ffffff; 
+        }
+        
+        .blessing-box { 
+            border-left: 6px solid #1db954; 
+            padding-left: 25px; 
+            margin: 70px 0; 
+            font-style: italic; 
+            color: #1db954; 
+            font-size: 1.6rem; 
+            line-height: 1.5; 
+            background: rgba(29, 185, 84, 0.05); 
+            padding: 30px 25px;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .player-bar { 
+            position: fixed; 
+            bottom: 0; 
+            left: 0; 
+            right: 0; 
+            background: rgba(18, 18, 18, 0.95); 
+            padding: 20px; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            border-top: 1px solid #333; 
+            backdrop-filter: blur(15px);
+        }
+
+        .progress-bar { 
+            width: 90%; 
+            height: 4px; 
+            background: #4f4f4f; 
+            margin-bottom: 10px; 
+            border-radius: 2px; 
+        }
+
+        .progress-fill { 
+            width: 65%; /* Simula que a música está no meio */
+            height: 100%; 
+            background: #1db954; 
+            border-radius: 2px; 
+        }
+
+        .player-info { 
+            font-size: 0.9rem; 
+            color: #b3b3b3; 
+            font-weight: bold; 
+        }
+
+        footer { 
+            margin-top: 100px; 
+            padding-bottom: 180px; 
+            font-size: 1.4rem; 
+            color: #1db954; 
+            text-align: center; 
+            font-weight: 800; 
+        }
+
+        @media (min-width: 600px) {
+            .album-header { flex-direction: row; text-align: left; align-items: flex-end; }
+            .cover-art { width: 220px; height: 220px; }
+            .album-info h1 { font-size: 4rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="lyrics-container">
+        <div class="album-header">
+            <div class="cover-art">
+                <img src="https://i.imgur.com/atAWFdR.jpg" alt="Lucas e Karina">
+            </div>
+            <div class="album-info">
+                <p>Playlist: Nossa Vida</p>
+                <h1>Para: Lucas</h1>
+            </div>
+        </div>
+
+        <div class="lyrics-content">
+            <p>Lembra de onde tudo começou?</p>
+            <p class="highlight-lyrics">Foi naquela sala de aula do SENAI...</p>
+            
+            <p>Você era o meu professor e, por mais que você jure para todo mundo que fui eu quem começou, nós dois sabemos muito bem quem foi que deu em cima primeiro! 🤣🤣</p>
+
+            <p class="highlight-lyrics">A gente se apaixonou, se perdeu e se encontrou de novo.</p>
+
+            <p>Erramos, sim, mas decidimos que a nossa vontade de dividir a vida era maior que qualquer erro. E o nosso "juntos" já começou com o Noah ao nosso lado.</p>
+
+            <p>No dia 07/05/2023, damos o passo de morar debaixo do mesmo teto. Teve briga, teve muito ajuste, mas teve um amor que não deixou a gente soltar a mão um do outro.</p>
+
+            <p class="highlight-lyrics">E aí, veio a maior surpresa das nossas vidas.</p>
+
+            <p>Em novembro de 2024, descobrimos a gravidez. Foi um choque, um milagre, porque a gente achava que não seria possível... mas Deus enviou o Mateus para mostrar que Ele cuida de tudo.</p>
+            
+            <div class="blessing-box">
+                "Que a nossa casa em construção seja um santuário de paz, repleta de amor e abençoada por Deus em cada detalhe."
+            </div>
+            
+            <p>Eu te amo e te admiro demais, Lucas. Sei que o Mateus demanda todo o nosso cuidado agora, que o estresse cansa e o tempo para nós dois fica curto...</p>
+
+            <p class="highlight-lyrics">Mas peço que tenhamos paciência um com o outro.</p>
+
+            <p>Isso tudo é uma fase e vai passar. Nossos filhos vão crescer, o mundo vai girar e, no fim das contas, continuaremos sendo nós dois, colhendo o amor que plantamos.</p>
+        </div>
+
+        <footer>
+            Com todo o meu amor, <br>
+            Da sua Macarena.
+        </footer>
+    </div>
+
+    <div class="player-bar">
+        <div class="progress-bar">
+            <div class="progress-fill"></div>
+        </div>
+        <div class="player-info">
+            Tocando Agora: O Milagre da Nossa Família
+        </div>
+    </div>
+
+</body>
+</html>
